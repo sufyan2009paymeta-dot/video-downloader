@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">منزّل الفيديو</string>
+    <string name="subtitle">الصق رابط الفيديو وحمّله إلى مجلد التنزيلات</string>
+    <string name="url_hint">https://…</string>
+    <string name="paste">لصق</string>
+    <string name="download">تحميل</string>
+    <string name="update_engine">تحديث المحرك (yt-dlp)</string>
+    <string name="no_link_in_clipboard">لا يوجد رابط في الحافظة</string>
+    <string name="invalid_link">ضع رابطًا يبدأ بـ http أو https</string>
+    <string name="status_preparing">جارٍ تجهيز المحرك… أول مرة يستغرق بعض الثواني</string>
+    <string name="status_ready">جاهز. الصق رابطًا ثم اضغط تحميل</string>
+    <string name="status_engine_failed">تعذّر تجهيز المحرك: %1$s</string>
+    <string name="engine_not_ready">المحرك لم يجهز بعد</string>
+    <string name="status_starting">جارٍ بدء التحميل…</string>
+    <string name="status_downloading">%1$d%% %2$s</string>
+    <string name="eta">— بقي %1$d ثانية</string>
+    <string name="status_saved">تم الحفظ في التنزيلات: %1$s</string>
+    <string name="status_failed">فشل التحميل: %1$s</string>
+    <string name="status_updating">جارٍ تحديث المحرك…</string>
+    <string name="status_updated">تم تحديث المحرك بنجاح</string>
+    <string name="status_update_failed">تعذّر تحديث المحرك: %1$s</string>
+    <string name="error_no_file">انتهى التنزيل لكن لم أجد الملف الناتج</string>
+    <string name="error_save">تعذّر الحفظ في مجلد التنزيلات</string>
+    <string name="supported_title">ما يعمل وما لا يعمل</string>
+    <string name="supported_body">يعمل مع أغلب المواقع العامة: يوتيوب، تيك توك، إنستغرام (منشورات عامة)، فيسبوك، إكس/تويتر، فيميو، ريديت، ساوند كلاود وغيرها.\n\nلا يعمل مع المواقع المحمية بـ DRM مثل نتفليكس وشاهد وديزني+، ولا مع المحتوى الخاص أو المدفوع أو الذي يحتاج تسجيل دخول.\n\nإذا توقّف موقع عن العمل بعد تحديثاته، اضغط «تحديث المحرك».</string>
+</resources>
